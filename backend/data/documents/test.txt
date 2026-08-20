@@ -1,0 +1,5 @@
+My AI Personal Workspace contains Spotify, GitHub, Gmail, and weather integrations.
+
+The backend uses FastAPI and an AI agent to decide whether a request should use an MCP tool or normal AI chat.
+
+The project will also use RAG to answer questions from uploaded documents.
